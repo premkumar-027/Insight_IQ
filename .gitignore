@@ -1,0 +1,63 @@
+# Dependency directories
+node_modules/
+node-portable/
+frontend/node_modules/
+
+# Next.js build output
+.next/
+frontend/.next/
+out/
+frontend/out/
+
+# Python virtual environments
+venv/
+backend/venv/
+.venv/
+env/
+backend/env/
+
+# Python cache & build files
+__pycache__/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Local configuration and environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env*
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+backend_output.log
+frontend_output.log
+
+# Temporary / Cached Data files
+backend/cache/
+test.csv
+
+# TypeScript build info
+*.tsbuildinfo
+frontend/*.tsbuildinfo
